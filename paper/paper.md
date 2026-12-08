@@ -92,7 +92,7 @@ The model is implemented as a modular Python package with an object-oriented des
 
 GTFS4EV has been developed within the HORIZON OpenMod4Africa project, supporting energy and transport modelling in data-constrained regions. By relying on widely available GTFS inputs and transparent modelling assumptions, the framework enables reproducible and transferable analyses. Its main limitation is its current reliance on frequency-based GTFS service representations that limits its applicability to schedule-based feeds. Where service patterns allow, however, these feeds can be converted into frequency-based representations prior to using GTFS4EV. The software is released as open source and designed for easy extension, with the aim of adoption by a wide community.
 
-It has already been applied in several studies, including minibus electrification in African cities [@Dumoulin2026], charging infrastructure planning in Addis Ababa [@Belachew2026], as well as of solar-based charging for the bus rapid transit (BRT) system in Dakar [Dumoulin2026BRT].
+It has already been applied in several studies, including minibus electrification in African cities [@Dumoulin2026], charging infrastructure planning in Addis Ababa [@Yifru2025], as well as of solar-based charging for the bus rapid transit (BRT) system in Dakar [@Dumoulin2026BRT].
 
 # Acknowledgements
 
