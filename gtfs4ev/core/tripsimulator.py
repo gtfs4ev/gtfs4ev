@@ -688,7 +688,7 @@ class TripSimulator:
 
         # Create base map centered at the first valid position
         first_position = df.iloc[0]
-        m = folium.Map(location=[first_position['latitude'], first_position['longitude']], zoom_start=12, tiles="CartoDB positron")
+        m = folium.Map(location=[first_position['latitude'], first_position['longitude']], zoom_start=12, tiles="OpenStreetMap")
 
         # Add trip shape (polyline) to the map if available
         trip_linestring = self.gtfs_manager.get_shape(self.trip_id)

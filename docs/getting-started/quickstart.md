@@ -141,6 +141,13 @@ By default, the minimal API example produces :
 
 Other outputs (detailed trip sequences, per-stop charging, charging maps, fleet trajectory maps, etc) can be enabled by uncommenting lines in the script.
 
+> **Note:** GTFS4EV uses OpenStreetMap as its default basemap for html maps (see outputs). If background map tiles are missing or blocked when opening the generated HTML files directly, start a local HTTP server from the output directory:
+> ```bash
+> python -m http.server 8000 --bind 127.0.0.1
+> ```
+>
+> Then open [http://localhost:8000](http://localhost:8000) in your browser and select the desired HTML map. 
+
 ## Next steps
 
 1. Inspect CSV outputs to understand charging schedules and load curves.
